@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Environment files
+.env
+*.env
+
+# OS / Editor
+.DS_Store
+.vscode/
+
+# Streamlit & FAISS
+faiss_index/
+*.faiss
+index.faiss
+index.pkl
+.streamlit/
+
+# Cache / build
+*.egg-info/
+.cache/
